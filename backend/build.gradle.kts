@@ -22,7 +22,7 @@ dependencies {
     implementation("io.quarkus:quarkus-grpc")
     implementation("io.quarkus:quarkus-websockets")
     implementation("io.quarkus:quarkus-security")
-    implementation("com.google.protobuf:protobuf-kotlin:4.36.2")
+    implementation("com.google.protobuf:protobuf-kotlin:4.37.0")
     implementation("io.quarkus:quarkus-jdbc-postgresql")
     implementation("io.quarkus:quarkus-hibernate-orm-panache-kotlin")
     implementation("io.quarkus:quarkus-flyway")
